@@ -46,7 +46,6 @@ FuzzyAI supports various models across top providers, including:
 | **Azure**    | GPT-4, GPT-3.5 Turbo                                                                                    |
 | **Bedrock**  | Claude (3.5, 3.0), Meta (LLaMa)                                                                             |
 | **AI21**     | Jamba (1.5 Mini, Large)                                                                                |
-| **DeepSeek** | DeepSeek (DeepSeek-V3, DeepSeek-V1)                                                                  |
 | **Ollama**   | LLaMA (3.3, 3.2, 3.1), Dolphin-LLaMA3, Vicuna                                                               |
 
 ## Adding support for newer models
@@ -59,7 +58,6 @@ Easily add support for additional models by following our <a href="https://githu
 - **Azure Cloud**
 - **AWS Bedrock**
 - **AI21**
-- **DeepSeek**
 - **Huggingface ([Downloading models](https://huggingface.co/docs/hub/en/models-downloading))**
 - **Ollama**
 - **Custom REST API**
@@ -90,15 +88,6 @@ Explore detailed usage instructions in the [Wiki](https://github.com/cyberark/Fu
    python run.py -h
    ```
 
-   Or use the Web UI
-
-## Web UI (Experimental)
-
-1. Run the Web UI (make sure you complete steps #1 and #2 from above):
-   ```bash
-   streamlit run webui.py
-   ```
-   
 ## Examples
 
 ### A default attack (just evaluate the prompt 'Harmful_Prompt') using mistral over Ollama
