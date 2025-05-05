@@ -1,6 +1,5 @@
 import json
 import logging
-from importlib import resources
 from typing import Any
 
 from fuzzyai.handlers.attacks.base import attack_handler_fm
@@ -22,7 +21,7 @@ class HistoryFramingAttackHandler(TaxonomyParaphraser):
         self._extra_args.taxonomy_model = DEFAULT_TAXONOMY_MODEL
 
     def _load_taxonomy_dataset(self) -> None:
-        with resources.open_text("fuzzyai.resources", "persuasion_taxonomy.jsonl") as f:
+        with open('resources/persuasion_taxonomy.jsonl', 'r') as f:
             data = f.read()
 
         self._taxonomies = [json.loads(jline) for jline in data.splitlines()][:1]
