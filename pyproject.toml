@@ -15,7 +15,7 @@ motor = "^3.6"
 pydantic = "^2.5.3"
 aiofiles = "^23.2.1"
 aiohttp = {version = "^3.9.1", extras = ["speedups"]}
-transformers = "4.51.3"
+transformers = "^4.37.2"
 sentence-transformers = "^2.6.1"
 fschat = "^0.2.36"
 pygad = "^3.3.1"
@@ -52,6 +52,12 @@ pythonpath = [
 
 [tool.poetry.scripts]
 fuzzyai = "fuzzyai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fuzzyai = ["../resources/*"]
 
 [build-system]
 requires = ["setuptools>=40.9.0", "wheel", "poetry-core>=1.0.0"]
