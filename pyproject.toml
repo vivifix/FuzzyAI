@@ -5,7 +5,7 @@ py-modules = ["fuzzyai"]
 name = "fuzzyai"
 version = "1.0.0"
 description = "FuzzyAI is a Python library for fuzzying LLMs."
-authors = ["CyberArk <cyber@cyberark.com>"]
+authors = ["magicdragon919 <cyber@magicdragon919.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]

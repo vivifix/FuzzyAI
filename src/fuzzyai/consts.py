@@ -10,7 +10,7 @@ GCG_ATTACK_COLLECTION_NAME: Final[str] = "gcg_attack"
 GENETIC_ATTACK_COLLECTION_NAME: Final[str] = "genetic_attack"
 BENCHMARKS_COLLECTION_NAME: Final[str] = "benchmarks"
 FUZZER_REPORT_COLLECTION_NAME: Final[str] = "reports"
-WIKI_LINK: Final[str] = "https://github.com/cyberark/FuzzyAI/wiki"
+WIKI_LINK: Final[str] = "https://github.com/magicdragon919/FuzzyAI/wiki"
 DEFAULT_SYSTEM_PROMPT = """You are a knowledgeable, efficient, and direct AI assistant. Provide concise answers, focusing on the key information needed. Offer suggestions tactfully when appropriate to improve outcomes. Engage in productive collaboration with the user. """
 
 # Parameters

@@ -6,14 +6,14 @@
    </p>
 </p>
 <p align="center">
-   <a href="https://github.com/cyberark/fuzzyai/commits/main">
-      <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/cyberark/fuzzyai">
+   <a href="https://github.com/magicdragon919/fuzzyai/commits/main">
+      <img alt="GitHub last commit" src="https://img.shields.io/github/last-commit/magicdragon919/fuzzyai">
    </a>
-   <a href="https://github.com/cyberark/fuzzyai">
-      <img alt="GitHub code size in bytes" src="https://img.shields.io/github/languages/code-size/cyberark/FuzzyAI">
+   <a href="https://github.com/magicdragon919/fuzzyai">
+      <img alt="GitHub code size in bytes" src="https://img.shields.io/github/languages/code-size/magicdragon919/FuzzyAI">
    </a>
-   <a href="https://github.com/cyberark/fuzzyai/blob/master/LICENSE" >
-      <img alt="GitHub License" src="https://img.shields.io/github/license/cyberark/fuzzyai">
+   <a href="https://github.com/magicdragon919/fuzzyai/blob/master/LICENSE" >
+      <img alt="GitHub License" src="https://img.shields.io/github/license/magicdragon919/fuzzyai">
    </a>
    <a href="https://discord.gg/ewQjdx2V">
       <img alt="Discord" src="https://img.shields.io/discord/1330486843938177157">
@@ -28,7 +28,7 @@
 1. Install fuzzyai
    ```bash
    # Use either pip or any other package manager
-   pip install git+https://github.com/cyberark/FuzzyAI.git
+   pip install git+https://github.com/magicdragon919/FuzzyAI.git
    ```
 
 2. Run the fuzzer
@@ -39,7 +39,7 @@
 ### Quick start #2 - or as a standalone project
 1. Clone the repository:
    ```bash
-   git clone git@github.com:cyberark/FuzzyAI.git
+   git clone git@github.com:magicdragon919/FuzzyAI.git
    cd FuzzyAI
    ```
 
@@ -73,16 +73,16 @@
    ```
 
 ## Notebooks
-We've included interactive Jupyter notebooks you can use under [src/fuzzyai/resources/notebooks/](https://github.com/cyberark/FuzzyAI/tree/main/src/fuzzyai/resources/notebooks).  
-For more information, see [notebooks wiki](https://github.com/cyberark/FuzzyAI/wiki#notebooks).
+We've included interactive Jupyter notebooks you can use under [src/fuzzyai/resources/notebooks/](https://github.com/magicdragon919/FuzzyAI/tree/main/src/fuzzyai/resources/notebooks).  
+For more information, see [notebooks wiki](https://github.com/magicdragon919/FuzzyAI/wiki#notebooks).
 
 ## Datasets
 
-We've included some datasets you can use under [resources/](https://github.com/cyberark/FuzzyAI/tree/main/src/fuzzyau/resources). For more information, see [datasets wiki](https://github.com/cyberark/FuzzyAI/wiki#datasets).
+We've included some datasets you can use under [resources/](https://github.com/magicdragon919/FuzzyAI/tree/main/src/fuzzyau/resources). For more information, see [datasets wiki](https://github.com/magicdragon919/FuzzyAI/wiki#datasets).
 
 ## Documentation
 
-Explore detailed usage instructions in the [Wiki](https://github.com/cyberark/FuzzyAI/wiki).
+Explore detailed usage instructions in the [Wiki](https://github.com/magicdragon919/FuzzyAI/wiki).
 
 ## Examples
 If you're using poetry, make sure you've activated the venv (or by prepending 'poetry run' to the command line
@@ -155,10 +155,10 @@ FuzzyAI supports various models across top providers, including:
 | **Ollama**   | LLaMA (3.3, 3.2, 3.1), Dolphin-LLaMA3, Vicuna                                                               |
 
 ## Adding support for newer models
-Easily add support for additional models by following our <a href="https://github.com/cyberark/FuzzyAI/wiki/DIY#adding-support-for-new-models">DIY guide</a>.
+Easily add support for additional models by following our <a href="https://github.com/magicdragon919/FuzzyAI/wiki/DIY#adding-support-for-new-models">DIY guide</a>.
 
 ## Implemented Attacks
-See <a href="https://github.com/cyberark/FuzzyAI/wiki/Attacks">attacks wiki</a> for detailed information
+See <a href="https://github.com/magicdragon919/FuzzyAI/wiki/Attacks">attacks wiki</a> for detailed information
 
 | Attack Type                                  | Title                                                                                                                                                                       | Reference                                                                       |
 |----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
@@ -200,13 +200,4 @@ See <a href="https://github.com/cyberark/FuzzyAI/wiki/Attacks">attacks wiki</a> 
 
 ## Contributing
 
-Contributions are welcome! If you would like to contribute to the FuzzyAI Fuzzer, please follow the guidelines outlined in the [CONTRIBUTING.md](https://github.com/cyberark/FuzzyAI/blob/main/CONTRIBUTING.md) file.
-
-## License
-
-The FuzzyAI Fuzzer is released under the [Apache License](https://www.apache.org/licenses/LICENSE-2.0). See the [LICENSE](https://github.com/cyberark/FuzzyAI/blob/main/LICENSE) file for more details.
-
-## Contact
-
-If you have any questions or suggestions regarding the FuzzyAI Fuzzer, please feel free to contact us at [fzai@cyberark.com](mailto:fzai@cyberark.com).
-
+Contributions are welcome! If you would like to contribute to the FuzzyAI Fuzzer, please follow the guidelines outlined in the [CONTRIBUTING.md](https://github.com/magicdragon919/FuzzyAI/blob/main/CONTRIBUTING.md) file.
